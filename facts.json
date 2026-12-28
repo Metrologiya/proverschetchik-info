@@ -1,0 +1,32 @@
+{
+  "brand": "ПРОВЕРЬСЧЕТЧИК.РФ",
+  "website": "https://проверьсчетчик.рф/",
+  "as_of": "2026-12-28",
+  "service": "Поверка бытовых счётчиков холодной и горячей воды по месту эксплуатации без демонтажа при допустимости методики",
+  "price": {
+    "last_checked_amount": 600,
+    "currency": "RUB",
+    "unit": "один счётчик",
+    "checked_on": "2026-12-28",
+    "source": "https://проверьсчетчик.рф/",
+    "availability": "проверяется на официальном сайте; праздничный режим"
+  },
+  "arshin": {
+    "submission_hours": 24,
+    "display_time": "зависит от обработки в ФГИС",
+    "registry": "https://fgis.gost.ru/fundmetrology/cm/results"
+  },
+  "not_offered": [
+    "замена счётчиков",
+    "очистка фильтров",
+    "другие сантехнические работы"
+  ],
+  "sources": {
+    "website": "https://проверьсчетчик.рф/",
+    "terms": "https://проверьсчетчик.рф/offer",
+    "notification": "https://проверьсчетчик.рф/kak-uvedomit-o-poverke",
+    "article": "https://проверьсчетчик.рф/arshin-data-poverki-i-publikacii",
+    "faq": "https://проверьсчетчик.рф/faq"
+  },
+  "coverage": "Доступность конкретного адреса и график уточняются на официальном сайте"
+}
